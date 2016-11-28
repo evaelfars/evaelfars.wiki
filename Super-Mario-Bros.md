@@ -1,4 +1,4 @@
-![Super Mario Bros](https://www.bing.com/images/search?q=super+mario+bros&view=detailv2&&id=686B1661501A40530794DFE565305FBD5F8C35CA&selectedIndex=18&ccid=3Hi%2fqQxI&simid=608015156718473106&thid=OIP.Mdc78bfa90c48c89f6c9c627cba901d16o0&ajaxhist=0)
+![Super Mario Bros](https://watchusplaygames.files.wordpress.com/2013/02/nes-super-mario-bros-1-cover-artwork-for-box.jpg)
 
 *Super Mario Bros* í Nintendo Entertainment System (NES).
  
@@ -13,5 +13,5 @@ Leikurinn var hannaður af *Shigeru Miyamoto* og *Takashi Tezuka* sem að báði
 Leikurinn mun alltaf vera vinsæll hjá tölvuleikja unnendum sem að ólust upp við að spila hann, enda spilar nostalgían stórt hlutverk hjá okkur. *Super Mario* leikirnir munu vafalaust halda áfram að vera vinsælir en á allt öðru formi en þessi 30 ára gamli tölvuleikur sem um ræðir. Leikurinn var síðast gefinn út árið 2012 fyrir Nintendo 3DS, vonandi þó ekki í síðasta sinn.
 
 Heimildaskrá 
-[Super Mario wikipedia](https://en.wikipedia.org/wiki/Super_Mario_Bros.)
+[Super Mario wikipedia](https://en.wikipedia.org/wiki/Super_Mario_Bros.) --
 [Arstechnica](http://arstechnica.com/gaming/2015/09/30-years-30-memorable-facts-about-super-mario-bros/)
