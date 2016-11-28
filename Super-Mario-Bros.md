@@ -1,4 +1,4 @@
-![Super Mario Bros](https://watchusplaygames.files.wordpress.com/2013/02/nes-super-mario-bros-1-cover-artwork-for-box.jpg)
+![Super Mario Bros](https://i.ytimg.com/vi/xIgTFfsL9OA/hqdefault.jpg)
 
 *Super Mario Bros* í Nintendo Entertainment System (NES).
  
